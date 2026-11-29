@@ -136,7 +136,7 @@
 .academic-lab .people-section { border:0; padding-bottom:var(--section); }
 .academic-lab .people-section .people-grid { grid-template-columns:repeat(4,minmax(0,1fr)); gap:30px; margin-top:54px; grid-auto-flow:dense; }
 .academic-lab .person-card { display:block; border:0; padding:0; }
-.academic-lab .person-photo { width:100%; height:auto; aspect-ratio:1 / 1.05; background:linear-gradient(145deg,#e9f0f6,#d2e0eb); filter:grayscale(1); object-fit:cover; border-radius:4px; }
+.academic-lab .person-photo { width:100%; height:auto; aspect-ratio:1 / 1.05; background:linear-gradient(145deg,#e9f0f6,#d2e0eb); object-fit:cover; border-radius:4px; }
 .academic-lab .person-copy h3 { font-size:25px; margin-top:24px; }
 .academic-lab .person-role { margin-top:10px; color:var(--primary); font-size:16px; }
 .academic-lab .person-affiliation { font-size:14px; }
