@@ -186,14 +186,20 @@
 
 .academic-lab .contact-section { display:grid; grid-template-columns:.9fr 1.1fr; align-items:start; gap:clamp(40px,7vw,100px); padding-top:clamp(70px,7vw,110px); min-height:60vh; }
 .contact-section .section-heading { max-width:560px; }
-.contact-information { min-width:0; padding-top:4px; }
-.contact-details { margin:0; border-top:1px solid var(--line); }
-.contact-item { padding:30px 0; border-bottom:1px solid var(--line); }
-.contact-item dt { margin-bottom:14px; color:var(--primary); font-size:14px; font-weight:500; letter-spacing:.06em; text-transform:uppercase; }
-.contact-item dd { margin:0; color:var(--ink); font-size:20px; line-height:1.55; overflow-wrap:anywhere; }
-.contact-item a { text-decoration:underline; text-decoration-color:#9bbdce; text-underline-offset:7px; }
-.contact-item a:hover { color:var(--primary); }
-.contact-item .contact-email { font-size:clamp(20px,2.1vw,30px); }
+.contact-introduction { min-width:0; }
+.contact-picture { width:min(200px,100%); margin:0 auto 18px; }
+.contact-picture img { display:block; width:100%; aspect-ratio:1; object-fit:cover; object-position:center 35%; border-radius:50%; border:1px solid var(--line); }
+.contact-information { min-width:0; width:100%; max-width:440px; justify-self:center; padding-top:4px; text-align:center; }
+.contact-information .contact-name { margin:0 0 6px; color:var(--primary); font-weight:700; line-height:1.4; overflow-wrap:anywhere; }
+.contact-details { margin:0; }
+.contact-item { padding:6px 0; }
+.contact-item dt { margin-bottom:5px; color:var(--primary); font-size:var(--contact-label-size,14px); font-weight:500; letter-spacing:.06em; text-transform:uppercase; }
+.contact-details--unlabelled dt { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+.contact-item dd { margin:0; color:var(--ink); font-size:var(--contact-value-size,20px); line-height:1.55; overflow-wrap:anywhere; }
+.contact-item dd a { font-size:inherit; }
+.contact-item a { text-decoration:none; }
+.contact-item a:hover { color:var(--primary); text-decoration:underline; text-underline-offset:4px; }
+.contact-item .contact-email { font-size:var(--contact-value-size,1.125rem); }
 .contact-empty { padding-top:30px; border-top:1px solid var(--line); color:var(--muted); }
 
 .academic-lab .site-footer { width:100%; max-width:none; padding:90px max(var(--gutter),calc((100% - var(--max))/2 + var(--gutter))) 34px; background:radial-gradient(at 15% 10%,#174f6d50,transparent 65%),#05243e; color:#fff; border:0; }
@@ -250,7 +256,7 @@
 @media(max-width:760px) {
   .academic-lab .contact-section { grid-template-columns:1fr; gap:32px; min-height:0; padding-top:64px; }
   .contact-information { padding-top:0; }
-  .contact-item { padding:26px 0; }
+  .contact-item { padding:6px 0; }
   .academic-lab { --section:84px; }
   .academic-lab .site-header { min-height:0; flex-wrap:wrap; padding-block:4px 0; gap:0; }
   .academic-lab .brand { width:100%; }
