@@ -150,6 +150,19 @@
 .academic-lab .publication-entry { font-size:18px; padding-block:28px; border-bottom:1px solid var(--line); }
 .academic-lab .publication-citation { line-height:1.8; max-width:1140px; }
 .academic-lab .publication-title { color:var(--ink); text-decoration-color:#9bbdce; text-underline-offset:5px; }
+
+.academic-lab .trainings-section { padding-top:clamp(64px,7vw,110px); }
+.training-list { margin-top:clamp(32px,5vw,60px); }
+.training-list:not(:empty) { border-top:1px solid var(--line); }
+.training-workshop { padding-block:clamp(26px,4vw,48px); border-bottom:1px solid var(--line); }
+.training-workshop--with-figure { display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,1fr); align-items:start; gap:clamp(24px,5vw,72px); }
+.training-copy { min-width:0; max-width:76ch; }
+.academic-lab .training-copy .mono-label { margin:0 0 10px; color:var(--primary); }
+.academic-lab .training-copy h3 { margin:0 0 14px; font-size:clamp(24px,2.4vw,32px); }
+.training-copy p { margin:0 0 14px; color:var(--muted); font-size:min(var(--cms-text-size,18px), max(1rem, 5.2vw)); }
+.training-copy .text-link { margin-top:4px; }
+.training-figure { margin:0; min-width:0; }
+.training-figure img { display:block; width:auto; max-width:100%; max-height:320px; border-radius:4px; }
 .portfolio-tools { display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) auto; gap:28px; align-items:end; margin-top:48px; padding:30px; background:var(--soft); border:1px solid #e1eaf1; border-radius:4px; }
 .portfolio-tools label { display:block; font-size:14px; color:var(--ink); margin-bottom:10px; }
 .portfolio-tools input,.portfolio-tools select { width:100%; min-height:54px; padding:13px 16px; border:1px solid #afc3d2; border-radius:2px; background:#fff; color:var(--ink); font:400 16px var(--text); }
@@ -290,6 +303,7 @@
   .solution-row--with-image .solution-copy { padding:0; }
 }
 @media(max-width:760px) {
+  .training-workshop--with-figure { grid-template-columns:minmax(0,1fr); }
   .academic-lab .contact-section { grid-template-columns:1fr; gap:32px; min-height:0; padding-top:64px; }
   .contact-information { padding-top:0; }
   .contact-item { padding:6px 0; }
