@@ -40,6 +40,12 @@ if (pageViews.length && pageTabs.length && pageTabList) {
     try { return document.getElementById(decodeURIComponent(hash.slice(1))); }
     catch { return null; }
   };
+  const trainingCatalogue = document.querySelector('[data-training-catalogue]');
+  const workshopOutlines = [...document.querySelectorAll('[data-training-outline]')];
+  const showWorkshop = active => {
+    if (trainingCatalogue) trainingCatalogue.hidden = Boolean(active);
+    workshopOutlines.forEach(outline => { outline.hidden = outline !== active; });
+  };
   let selectedPage;
   const selectPage = view => {
     if (selectedPage === view) return;
@@ -56,12 +62,14 @@ if (pageViews.length && pageTabs.length && pageTabList) {
     const target = fragmentTarget(hash);
     const view = target?.closest('[data-page]');
     if (!view) return false;
+    const outline = target.closest('[data-training-outline]');
+    showWorkshop(outline);
     selectPage(view);
     if (updateHistory && window.location.hash !== hash) window.history.pushState(null, '', hash);
-    if (focusPanel) view.focus({ preventScroll: true });
+    if (focusPanel) (outline?.querySelector('h2') ?? view).focus({ preventScroll: true });
     if (scroll) {
       const primaryTarget = pageTabs.some(tab => tab.getAttribute('href') === hash);
-      if (primaryTarget) window.scrollTo({ top: 0, behavior: 'instant' });
+      if (primaryTarget || target === outline) window.scrollTo({ top: 0, behavior: 'instant' });
       else target.scrollIntoView({ block: 'start', behavior: 'instant' });
     }
     return true;
@@ -95,7 +103,10 @@ if (pageViews.length && pageTabs.length && pageTabList) {
   const followHistory = () => navigate(window.location.hash || '#home', { updateHistory: false });
   window.addEventListener('popstate', followHistory);
   window.addEventListener('hashchange', followHistory);
-  if (!navigate(window.location.hash, { updateHistory: false, scroll: false })) selectPage(pageViews[0]);
+  if (!navigate(window.location.hash, { updateHistory: false, scroll: false })) {
+    showWorkshop(null);
+    selectPage(pageViews[0]);
+  }
   if (window.location.hash) window.requestAnimationFrame(followHistory);
 }
 
