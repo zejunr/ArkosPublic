@@ -195,10 +195,6 @@ html:not(.tabs-enabled) .training-outline { margin-top:clamp(48px,7vw,100px); }
 .project-meta { display:flex; flex-direction:column; gap:14px; font-size:14px; color:var(--muted); }
 .project-meta span:first-child { font-size:23px; color:var(--primary); font-weight:500; font-variant-numeric:tabular-nums; }
 .academic-lab .project h3 { font-size:26px; line-height:1.35; max-width:1000px; }
-.project dl { display:flex; flex-wrap:wrap; gap:12px 40px; margin-top:20px; font-size:16px; }
-.project dl div { display:flex; gap:12px; }
-.project dt { color:var(--muted); }
-.project dd { margin:0; }
 .project details { margin-top:20px; }
 .project summary { display:list-item; width:fit-content; color:var(--primary); font-size:16px; cursor:pointer; }
 .project-summary { margin-top:20px; max-width:950px; color:var(--muted); font-size:17px; line-height:1.8; }
@@ -374,8 +370,6 @@ html:not(.tabs-enabled) .training-outline { margin-top:clamp(48px,7vw,100px); }
   .filter-reset { justify-self:start; min-height:36px; }
   .project { grid-template-columns:1fr; gap:22px; padding-block:30px; }
   .project-meta { flex-direction:row; flex-wrap:wrap; align-items:center; gap:22px; }
-  .project dl { flex-direction:column; gap:10px; }
-  .project dl div { flex-direction:column; gap:2px; }
   .academic-lab .project h3 { font-size:24px; }
   .solution-row { display:block; padding-bottom:40px; margin-bottom:40px; }
   .solution-row--with-image { display:block; }
