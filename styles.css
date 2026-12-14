@@ -291,7 +291,6 @@ small { font-size: 13px; }
   .partner-card-light { min-height: 210px; }
   .closing-actions { flex-direction: column; gap: 14px; }
   .footer-top { display: block; }
-  .footer-top > .text-link { margin-top: 20px; }
   .footer-details { display: block; margin-top: 34px; }
   .footer-details > div { align-items: flex-start; margin-top: 22px; }
 }

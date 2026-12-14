@@ -275,12 +275,12 @@ html:not(.tabs-enabled) .training-outline { margin-top:clamp(48px,7vw,100px); }
 .academic-lab .footer-top { align-items:end; padding-bottom:50px; border:0; }
 .academic-lab .site-footer .mono-label { color:#a4c5db; }
 .academic-lab .site-footer h2 { max-width:830px; margin-top:26px; font-size:clamp(34px,4.3vw,64px); line-height:1.1; }
-.academic-lab .footer-top > .text-link { white-space:nowrap; color:#fff; border:1px solid #7fa6be70; padding:12px 22px; border-radius:3px; text-decoration:none; }
-.academic-lab .footer-top > .text-link:hover { background:#ffffff0c; }
+.footer-nav { display:flex; flex-direction:column; align-items:flex-end; max-width:16rem; text-align:right; overflow-wrap:anywhere; }
+.academic-lab .footer-nav .text-link { display:block; min-height:36px; padding-block:6px; color:#e1edf5; text-decoration-color:#8db5d0; }
+.academic-lab .footer-nav .text-link:hover { color:#b8e4ff; }
 .academic-lab .footer-details { padding-top:30px; border-top:1px solid #9ebbd02e; color:#bdd0df; font-size:15px; }
 .academic-lab .footer-details p { max-width:650px; font-size:15px; }
 .academic-lab .footer-details > div { display:flex; gap:28px; }
-.academic-lab .footer-details .text-link { font-size:15px; color:#e1edf5; text-decoration-color:#8db5d0; }
 :focus-visible { outline:3px solid #39a4d6; outline-offset:5px; }
 
 @media(max-width:1100px) {
@@ -380,6 +380,7 @@ html:not(.tabs-enabled) .training-outline { margin-top:clamp(48px,7vw,100px); }
   .academic-lab .solution-copy h3 { font-size:30px; }
   .academic-lab .site-footer { padding-top:64px; }
   .academic-lab .footer-top { gap:30px; align-items:start; }
+  .footer-nav { align-items:flex-start; margin-top:20px; text-align:left; }
   .academic-lab .site-footer h2 { font-size:38px; }
   .academic-lab .footer-details { flex-direction:column; gap:24px; }
 }
